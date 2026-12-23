@@ -52,6 +52,6 @@ jobs:
         with:
           python-version: "3.13"
       - name: Install compatible dependency pins (no HA)
-        run: python -m pip install catgenie==0.1.6 pydantic==2.14.2 curl_cffi==0.17.0
+        run: python -m pip install catgenie==0.1.6 pydantic==2.14.4 curl_cffi==0.17.0
       - name: Offline adapter and model compatibility
         run: python -B -m unittest discover -s tests -p test_unknown_operation_state.py -q
